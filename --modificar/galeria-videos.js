@@ -1,5 +1,13 @@
 
 window.VIDEOS = [
+
+    {
+        src: "Galeria videos/defensa.mp4",
+        titulo: "Defensa de Proyecto BTH 2026",
+        categoria: "",
+        descripcion: "Revive la defensa de los proyectos de bachiller 2026",
+        miniatura: "img/defensa.png"
+    },
     
     {
         src: "Galeria videos/varones.mp4",
