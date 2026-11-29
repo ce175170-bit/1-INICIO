@@ -6,27 +6,27 @@ window.NOTICIAS_CONFIG = {
 window.NOTICIAS = [
 
     {
-        fecha: "24 de noviembre de 2026",
-        titulo: "GANADORAS DEL CONCURSO DE TIKTOK «CRECIENDO SEGUROS Y FELICES»",
-        resumen: "El Gobierno Autónomo Municipal de Betanzos felicita a las dos ganadoras de este concurso, que tuvo como objetivo promover la creatividad y expresión de niñas",
-        imagen: "Noticias/noti30.png",
-        enlace: "https://www.facebook.com/share/v/19kSBSeidr/"
+        fecha: "29 de noviembre de 2026",
+        titulo: "¡Mucha creatividad y talento en el Nivel Inicial de Betanzos!",
+        resumen: "Como parte de las actividades del Plan Operativo Anual (POA), los niños y niñas de la Unidad Educativa Villa Imperial A brillaron con una hermosa presentación",
+        imagen: "Noticias/noti33.jpg",
+        enlace: "https://www.facebook.com/share/p/1HPT5fuF8q/"
     },
 
     {
-        fecha: "24 de noviembre de 2026",
-        titulo: "Choferes suben ilegalmente tarifas tras el alza del diésel",
-        resumen: "De manera automática, e ilegal, varios choferes del transporte público subieron las tarifas de micros y minibuses poniendo como excusa la reciente elevación del precio del diésel.",
-        imagen: "Noticias/noti31.png",
-        enlace: "https://elpotosi.net/local/20261124_choferes-suben-ilegalmente-tarifas-tras-el-alza-del-diesel.html"
+        fecha: "29 de noviembre de 2026",
+        titulo: "Ministerio: no hay normativa sobre actos de titulación",
+        resumen: "El Ministerio de Educación comunicó que no se ha dispuesto ningún a normativa sobre los actos de titulación de bachilleres",
+        imagen: "Noticias/noti34.jpg",
+        enlace: "https://elpotosi.net/local/20261129_ministerio-no-hay-normativa-sobre-actos-de-titulacion.html"
     },
 
     {
-        fecha: "24 de noviembre de 2026",
-        titulo: "SELECCIÓN DE TALLA BAJA DE FUTSAL  SIN PASAJES PARA VOLVER A BOLIVIA",
-        resumen: "La Selección Boliviana de Fútbol de Talla Baja vive dos realidades  en el Mundial de  Marruecos. Dentro de la cancha, es protagonista y líder invicto",
-        imagen: "Noticias/noti32.jpg",
-        enlace: "https://www.facebook.com/share/p/1CXEy97LM6/"
+        fecha: "29 de noviembre de 2026",
+        titulo: "Bachilleres ya cuentan con sus calificaciones finales",
+        resumen: "Las calificaciones de los estudiantes de sexto de secundaria fueron introducidas en el sistema hasta este 20 de noviembre",
+        imagen: "Noticias/noti35.jpg",
+        enlace: "https://elpotosi.net/local/20261123_bachilleres-ya-cuentan-con-sus-calificaciones-finales.html"
     },
 
     {
