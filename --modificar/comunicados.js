@@ -8,17 +8,17 @@ window.COMUNICADOS = [
     {
         etiqueta: "INVITACION",
         titulo: "Acto de graduacion bachilleres gestion 2026",
-        fecha: "29 DE NOVIEMBRE DE 2026",
+        fecha: "07 DE DICIEMBRE DE 2026",
         imagen: "Comunicados/comunicado15.png",
         descripcion: "Quedan invitados todos en general"
     },
 
     {
-        etiqueta: "RECONOCIMIENTO",
-        titulo: "Equipo de basquet del colegio J.F.B. ",
-        fecha: "24 DE NOVIEMBRE DE 2026",
-        imagen: "Comunicados/recuerdo.jpeg",
-        descripcion: "Jugadores formados desde los 11 años, hasta el ultimo año de colegio"
+        etiqueta: "COMUNICADO INFORMATIVO",
+        titulo: "Como obtener el diploma de bachiller en formato digital",
+        fecha: "07 DE DICIEMBRE DE 2026",
+        imagen: "Comunicados/comunicado16.png",
+        descripcion: "Enlace para obtener el diploma: https://diplomas.portal.minedu.gob.bo/"
     },
 
     {

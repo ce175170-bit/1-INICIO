@@ -2,6 +2,14 @@
 window.VIDEOS = [
 
     {
+        src: "https://youtube.com/shorts/qS__L5lYZhk?si=giBBYi370sPCgPPf",
+        titulo: "Tutorial como obtener el diploma de bachiller digital",
+        categoria: "",
+        descripcion: "Aprende cómo obtener tu diploma de bachiller en formato digital",
+        miniatura: "img/titulo.jpg"
+    },
+
+    {
         src: "Galeria videos/defensa.mp4",
         titulo: "Defensa de Proyecto BTH 2026",
         categoria: "",

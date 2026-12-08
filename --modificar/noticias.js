@@ -6,27 +6,27 @@ window.NOTICIAS_CONFIG = {
 window.NOTICIAS = [
 
     {
-        fecha: "29 de noviembre de 2026",
-        titulo: "¡Mucha creatividad y talento en el Nivel Inicial de Betanzos!",
-        resumen: "Como parte de las actividades del Plan Operativo Anual (POA), los niños y niñas de la Unidad Educativa Villa Imperial A brillaron con una hermosa presentación",
-        imagen: "Noticias/noti33.jpg",
-        enlace: "https://www.facebook.com/share/p/1HPT5fuF8q/"
+        fecha: "07 de diciembre de 2026",
+        titulo: "Promoción 2026 Col. Juan Francisco Bohórquez",
+        resumen: "Programa de actos de graduación de los bachilleres del Colegio Juan Francisco Bohórquez, gestión 2026",
+        imagen: "Noticias/noti36.jpg",
+        enlace: "https://www.facebook.com/share/p/1BVYow6M1t/"
     },
 
     {
-        fecha: "29 de noviembre de 2026",
-        titulo: "Ministerio: no hay normativa sobre actos de titulación",
-        resumen: "El Ministerio de Educación comunicó que no se ha dispuesto ningún a normativa sobre los actos de titulación de bachilleres",
-        imagen: "Noticias/noti34.jpg",
-        enlace: "https://elpotosi.net/local/20261129_ministerio-no-hay-normativa-sobre-actos-de-titulacion.html"
+        fecha: "07 de diciembre de 2026",
+        titulo: "𝗜𝗡𝗙𝗢𝗥𝗠𝗔𝗖𝗜Ó𝗡 𝗦𝗢𝗕𝗥𝗘 𝗟𝗢𝗦 𝗣𝗥𝗘𝗖𝗜𝗢𝗦 𝗥𝗘𝗙𝗘𝗥𝗘𝗡𝗖𝗜𝗔𝗟𝗘𝗦 𝗗𝗘 𝗟𝗔 𝗖𝗔𝗡𝗔𝗦𝗧𝗔 𝗙𝗔𝗠𝗜𝗟𝗜𝗔𝗥",
+        resumen: "El Gobierno Autónomo Municipal de Betanzos, a través de la Intendencia Municipal, da a conocer los precios referenciales de los principales productos de la canasta familiar",
+        imagen: "Noticias/noti37.jpg",
+        enlace: "https://www.facebook.com/share/p/19xw8wJHuJ/"
     },
 
     {
-        fecha: "29 de noviembre de 2026",
-        titulo: "Bachilleres ya cuentan con sus calificaciones finales",
-        resumen: "Las calificaciones de los estudiantes de sexto de secundaria fueron introducidas en el sistema hasta este 20 de noviembre",
-        imagen: "Noticias/noti35.jpg",
-        enlace: "https://elpotosi.net/local/20261123_bachilleres-ya-cuentan-con-sus-calificaciones-finales.html"
+        fecha: "07 de diciembre de 2026",
+        titulo: "Inician cierres del año escolar en las unidades educativas",
+        resumen: "Tras haber concluido la formación curricular, las unidades educativas ya comenzaron a desarrollar los actos de cierre de gestión.",
+        imagen: "Noticias/noti38.jpg",
+        enlace: "https://elpotosi.net/local/20261207_inician-cierres-del-ano-escolar-en-las-unidades-educativas.html"
     },
 
     {
